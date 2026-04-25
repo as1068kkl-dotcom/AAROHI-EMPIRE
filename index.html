@@ -1,0 +1,102 @@
+<html>
+<head>
+  <title> AAROHI EMPIRE</title>
+  <style>
+    body{
+      margin:0;
+      font-family:arial;
+      background:#0a0a0a;
+      color:white;
+      scroll-behavior:smooth;
+    }
+    /*NAVBAR*/
+    nav{
+      position:fixed;
+      width:100%;
+      top:0;
+      background:rgba(0,0,0,0.8);
+      display:flex;
+      justify-content:center;
+      padding:15px;
+    }
+    nav a{
+      color:white;
+      margin:0 15px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+    nav a:hover{
+      color:#00ffff;
+    }
+    /*SECTIONS*/
+    section{
+      padding:100px 20px;
+      text-align:center;
+      opacity:0;
+      transform:translateY(40px);
+      animation:fadeUp 1s ease forwards;
+    }
+    section:nth-child(2){animation-delay:0.2s;}
+     section:nth-child(3){animation-delay:0.4s;}
+      section:nth-child(4){animation-delay:0.6s;}
+       section:nth-child(5){animation-delay:0.8s;}
+       /*HOME*/
+       #home h1{
+        font-size:45px;
+        color:#00ffff;
+       }
+/*GALLERY*/
+img{
+    width:180px;
+    margin:10px;
+    border-radius:10x;
+    transition:0.3s;
+}
+/*BUTTON*/
+button{
+    padding:10px 20px;
+    border:none;
+    background:#00ffff;
+    cursor:pointer;
+    font-weight:bold;
+}
+button:hover{
+    background:white;
+}
+/*ANIMATION*/
+@keyframes fadeUp{
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+</body>
+</nav>
+<a href="#home">Home</a>
+<a href="#1about.html">about</a>
+<a href="#gallery">gallery</a>
+<a href="#contact">contact</a>
+</nav>
+<section id="home">
+<h1>Aarohi EMPIRE</h1>
+<p> Future CEO| building my own legacy</p>
+</section>
+<section id="about">
+<h2>About Me</h2>
+<p> I am Aarohi, a future businesswoman with big dreams.
+    I want to build powerful ideas and lead with confidence.</p>
+</section>
+<section id="gallery">
+    <h2>gallery</h2>
+    <img src="">
+    <img src="https://via.placeholder.com/200">
+</section>
+<section id="contact">
+    <h2>Contact</h2>
+    <p>+91 9740393823</p>
+    <button onclick="alert('message sent!')"></button>
+</section>
+</body>
+</html>
